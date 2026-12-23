@@ -61,7 +61,6 @@ private val hiddenAdLayouts = listOf(
     "res/layout/ad_avito_network_avl_bdui.xml",
     "res/layout/yandex_ad.xml",
     "res/layout/yandex_list_ad.xml",
-    "res/layout/yandex_avl_ad.xml",
     "res/layout/my_target_ad.xml",
     "res/layout/my_target_list_ad.xml",
     "res/layout/sales_promo_widget_item.xml",
